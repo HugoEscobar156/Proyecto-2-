@@ -1,0 +1,16 @@
+body{
+    background-color: #000;
+}
+
+.card { 
+    margin: 10px;
+    width: 350px;
+    background-color: #f1e9e924;
+    color: #fff;
+}
+
+.card img {
+    width: 200px;
+    height: 200px;
+    object-fit: cover;
+}
